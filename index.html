@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Birthday Photobooth 📸</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+
+</head>
+
+<body>
+
+<div id="birthdayScreen">
+
+<h1>HEY</h1>
+
+<p>I made this photobooth just for you.</p>
+
+<p>Let's capture some memories 📸</p>
+
+<button onclick="enterBooth()">Open Photobooth</button>
+
+</div>
+
+<div id="flash"></div>
+
+<h1>Photobooth</h1>
+
+<select id="filter">
+
+<option value="none">Normal</option>
+<option value="grayscale(1)">Black & White</option>
+<option value="sepia(1)">Vintage</option>
+<option value="brightness(1.2) saturate(1.4)">Soft Glow</option>
+<option value="contrast(1.4)">Film</option>
+
+</select>
+
+<br><br>
+
+<div id="booth">
+
+<div id="cameraSection">
+
+<video id="video" autoplay playsinline></video>
+
+<h2 id="countdown"></h2>
+
+<button onclick="startBooth()">Start Photobooth</button>
+
+</div>
+
+<div id="previewStrip"></div>
+
+</div>
+
+<div id="result"></div>
+
+<br>
+
+<button onclick="downloadStrip()">Download Strip</button>
+
+<canvas id="canvas" width="400" height="400"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
